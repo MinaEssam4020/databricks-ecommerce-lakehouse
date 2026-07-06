@@ -1,0 +1,14 @@
+check_id,check_name,table_name,batch_id,failed_records,status,checked_at
+DQ01,orders_order_id_not_null,silver_orders,ALL,0,PASS,24:12.9
+DQ02,orders_customer_id_not_null,silver_orders,ALL,0,PASS,24:16.4
+DQ03,orders_status_valid,silver_orders,ALL,0,PASS,24:19.1
+DQ04,orders_no_duplicate_id,silver_orders,ALL,0,PASS,24:21.9
+DQ05,order_items_quantity_positive,silver_order_items,ALL,0,PASS,24:25.1
+DQ06,order_items_unit_price_nonneg,silver_order_items,ALL,0,PASS,24:28.4
+DQ07,payments_amount_nonneg,silver_payments,ALL,0,PASS,24:31.2
+DQ08,payments_status_valid,silver_payments,ALL,0,PASS,24:33.7
+DQ09,refunds_amount_nonneg,silver_refunds,ALL,0,PASS,24:36.8
+DQ10,customers_one_current_per_id,silver_customers,ALL,0,PASS,24:39.9
+DQ11,gold_daily_revenue_nonneg,gold_daily_sales,ALL,0,PASS,24:42.7
+DQ12,payments_failure_rate_watch,silver_payments,ALL,678,PASS,24:45.3
+DQ13,order_items_orphans,silver_order_items,ALL,27,WARNING,24:47.8

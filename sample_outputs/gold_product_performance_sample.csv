@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,total_quantity_sold,total_revenue,total_profit,refund_count,refund_rate
+108,Automotive Item 108,Automotive,Wayne,383,178290.33,97565.42,9,0.075
+97,Home & Kitchen Item 97,Home & Kitchen,Globex,347,169483.98,102780.17,1,0.0093
+84,Toys Item 84,Toys,Soylent,351,162906.12,78136.11,8,0.0708
+27,Fashion Item 27,Fashion,Wayne,337,162876.29,77686.06,6,0.0484
+145,Automotive Item 145,Automotive,Wayne,326,157167.86,93066.48,7,0.0667
+179,Toys Item 179,Toys,Globex,297,156655.38,55105.14,5,0.0521
+147,Sports Item 147,Sports,Stark,318,155772.3,151364.82,6,0.0526
+154,Toys Item 154,Toys,Hooli,322,154592.2,43534.4,5,0.0476
+100,Beauty Item 100,Beauty,Soylent,309,153767.67,47564.37,6,0.0583
+107,Automotive Item 107,Automotive,Wayne,313,151551.47,85580.46,7,0.0631
+73,Toys Item 73,Toys,Globex,334,149932.6,66155.38,7,0.0648
+78,Sports Item 78,Sports,Acme,340,146927.6,59336.8,4,0.0374
+87,Toys Item 87,Toys,Hooli,315,146040.3,45715.95,5,0.049
+24,Sports Item 24,Sports,Hooli,298,141445.7,64940.16,6,0.0638
+169,Automotive Item 169,Automotive,Hooli,296,140943.36,31361.2,5,0.0485
+153,Books Item 153,Books,Wayne,304,140223.04,76778.24,3,0.0306
+190,Books Item 190,Books,Globex,304,140216.96,50388.0,5,0.0515
+163,Beauty Item 163,Beauty,Umbrella,297,135414.18,41796.81,4,0.0449
+102,Automotive Item 102,Automotive,Hooli,295,133968.35,49144.05,9,0.0978
+53,Fashion Item 53,Fashion,Globex,288,131224.32,33122.88,4,0.043
+164,Automotive Item 164,Automotive,Globex,355,130501.55,70247.4,6,0.0513
+198,Electronics Item 198,Electronics,Wayne,267,127959.75,39110.16,8,0.0952
+95,Home & Kitchen Item 95,Home & Kitchen,Stark,277,127957.38,122702.69,3,0.0303
+98,Automotive Item 98,Automotive,Wayne,308,127662.92,70547.4,8,0.0792
+43,Automotive Item 43,Automotive,Initech,321,127565.4,61561.38,5,0.0495
+189,Fashion Item 189,Fashion,Wayne,365,127297.4,52275.3,1,0.0089
+187,Home & Kitchen Item 187,Home & Kitchen,Wayne,255,127058.85,82489.95,2,0.0233
+86,Toys Item 86,Toys,Soylent,321,127022.91,32189.88,8,0.0678
+92,Home & Kitchen Item 92,Home & Kitchen,Stark,298,126426.5,35771.92,6,0.0594
+161,Fashion Item 161,Fashion,Wayne,355,125907.85,35304.75,4,0.0351
+172,Home & Kitchen Item 172,Home & Kitchen,Acme,278,125583.72,26234.86,4,0.043
+120,Automotive Item 120,Automotive,Wayne,301,125276.2,52413.13,3,0.0309
+160,Fashion Item 160,Fashion,Wayne,322,124356.4,42175.56,5,0.0459
+105,Books Item 105,Books,Wayne,266,123924.08,29334.48,5,0.0543
+51,Electronics Item 51,Electronics,Hooli,322,123573.94,55332.48,6,0.0556
+12,Books Item 12,Books,Soylent,282,123194.52,60539.76,4,0.0412
+130,Home & Kitchen Item 130,Home & Kitchen,Globex,260,121076.8,58567.6,3,0.0319
+68,Sports Item 68,Sports,Initech,350,120746.5,52846.5,4,0.0367
+156,Home & Kitchen Item 156,Home & Kitchen,Globex,396,120720.6,34115.4,11,0.088
+81,Electronics Item 81,Electronics,Acme,286,120557.58,39027.56,10,0.101
+196,Home & Kitchen Item 196,Home & Kitchen,Wayne,315,120383.55,35554.05,8,0.0769
+90,Automotive Item 90,Automotive,Umbrella,303,120154.65,71944.32,5,0.05
+85,Beauty Item 85,Beauty,Umbrella,279,120084.39,28056.24,10,0.1031
+21,Electronics Item 21,Electronics,Acme,302,120063.12,49509.88,8,0.0808
+128,Fashion Item 128,Fashion,Hooli,316,119909.36,42502.0,4,0.0364
+174,Electronics Item 174,Electronics,Umbrella,287,118924.19,38041.85,2,0.0206
+101,Toys Item 101,Toys,Acme,284,117828.76,59603.08,4,0.0412
+110,Sports Item 110,Sports,Stark,313,117428.21,57166.32,5,0.0521
+162,Fashion Item 162,Fashion,Acme,283,116791.27,46375.21,4,0.0412
+142,Beauty Item 142,Beauty,Initech,270,116156.7,47339.1,3,0.0316
